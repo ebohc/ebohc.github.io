@@ -8,10 +8,12 @@
 <meta property="og:title" content="Victor Eboh | GRC and Security Compliance Leader">
 <meta property="og:description" content="Security compliance programs that pass the audit the first time and keep running after the auditor leaves.">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>:root{--ink:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--bg:#fff;--soft:#f5f5f7;--blue:#0071e3;--blue-h:#0077ed}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;color:var(--ink);background:var(--bg);line-height:1.47;font-size:17px;letter-spacing:-.022em}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;color:var(--ink);background:var(--bg);line-height:1.47;font-size:17px;letter-spacing:-.022em}
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1024px;margin:0 auto;padding:0 22px}
@@ -53,6 +55,7 @@ td:last-child{color:var(--muted)}
 .timeline li:last-child{padding-bottom:0}
 .timeline li::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--muted)}
 .timeline li.now::before{background:var(--blue);border-color:var(--blue)}
+.timeline .yr{margin:0 0 2px;font-size:13px;font-weight:600;color:var(--blue);letter-spacing:0}
 .timeline h3{margin:0 0 4px;font-size:21px;font-weight:600}
 .timeline p{margin:0;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -87,11 +90,11 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
 .results h2{color:#f5f5f7}
 .results .sub{color:#a1a1a6}
 .kicker{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#2997ff;margin:0 0 10px}
-.resgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:34px}
+.resgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .group{font-size:15px;font-weight:600;color:#f5f5f7;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid #2c2c2e}
-.res{background:#1d1d1f;border-radius:20px;padding:28px 22px 26px;border:1px solid #2c2c2e;transition:border-color .2s,transform .2s}
+.res{background:#1d1d1f;border-radius:20px;padding:32px 28px 30px;border:1px solid #2c2c2e;transition:border-color .2s,transform .2s}
 .res:hover{border-color:#2997ff;transform:translateY(-3px)}
-.res b{display:block;font-size:42px;line-height:1;font-weight:800;letter-spacing:-.03em;background:linear-gradient(120deg,#ffffff,#9ecbff);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.res b{display:block;font-size:48px;line-height:1;font-weight:800;letter-spacing:-.03em;background:linear-gradient(120deg,#ffffff,#9ecbff);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
 .res h3{font-size:19px;font-weight:600;margin:0 0 18px;line-height:1.3;color:#f5f5f7}
 .res .how{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#2997ff;margin:0 0 6px;padding-top:16px;border-top:1px solid #2c2c2e}
 .res p{margin:0;color:#a1a1a6;font-size:15.5px;line-height:1.45}
@@ -122,7 +125,7 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
   </ul>
   <div class="btns">
     <a class="btn primary" href="#work">See my work</a>
-    <a class="btn ghost" href="mailto:ebohc@protonmail.com">Email me</a>
+    <a class="btn ghost" href="mailto:ebohc@protonmail.com?subject=Resume%20request">Request my resume</a>
   </div>
 </div></header>
 
@@ -130,25 +133,12 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
   <p class="kicker">Track record</p>
   <h2>Security first. Then the audit.</h2>
   <p class="sub">I fixed the systems before I wrote the controls. These are numbers from work I did and led.</p>
-  <p class="group">Detection and response</p>
   <div class="resgrid">
       <div class="res"><b>45%</b><h3>Faster incident containment, 3 hours down to 1h 40m</h3><p class="how">How</p><p>Automated endpoint isolation and session revocation workflows in CrowdStrike</p></div>
-      <div class="res"><b>40%</b><h3>Fewer false-positive alerts</h3><p class="how">How</p><p>Wrote 30+ custom correlation rules in Splunk and tuned legacy detections, with better catch of privilege escalation</p></div>
-      <div class="res"><b>150</b><h3>SIEM alerts triaged every week</h3><p class="how">How</p><p>Separated real threats from noise and escalated confirmed incidents to response</p></div>
-      <div class="res"><b>20+</b><h3>Security incidents handled end to end</h3><p class="how">How</p><p>Took each one from detection to closure at a regulated pension fund, with evidence for regulator audits</p></div>
-  </div>
-  <p class="group">Cloud, vulnerabilities, people, and vendors</p>
-  <div class="resgrid">
-      <div class="res"><b>48 of 50</b><h3>AWS accounts under continuous monitoring</h3><p class="how">How</p><p>Standardized GuardDuty and Security Hub across production environments</p></div>
-      <div class="res"><b>40%</b><h3>Fewer critical vulnerabilities</h3><p class="how">How</p><p>Ran Tenable scans and drove each fix to closure with the system owner</p></div>
       <div class="res"><b>4.2%</b><h3>Phishing click rate, down from 18% across 450+ employees</h3><p class="how">How</p><p>Ran simulations and targeted training in KnowBe4 over two quarters</p></div>
-      <div class="res"><b>2</b><h3>High-risk vendors blocked before signing</h3><p class="how">How</p><p>Reviewed 25+ vendors before purchase. Blocked 2 without baseline encryption and made 4 more add SSO and MFA first</p></div>
-  </div>
-  <p class="group">Governance, audit, and leadership</p>
-  <div class="resgrid">
+      <div class="res"><b>48 of 50</b><h3>AWS accounts under continuous monitoring</h3><p class="how">How</p><p>Standardized GuardDuty and Security Hub across production environments</p></div>
       <div class="res"><b>6 mo</b><h3>ISO 27001 certification, plus a SOC 2 Type II report with 0 exceptions</h3><p class="how">How</p><p>Built the control set, evidence register, and risk process from scratch, both passed on the first attempt</p></div>
       <div class="res"><b>6</b><h3>Enterprise customer contracts unblocked</h3><p class="how">How</p><p>Streamlined SOC 2 readiness in Drata, cutting manual audit preparation by 120+ hours</p></div>
-      <div class="res"><b>10 &rarr; 2</b><h3>SOX ITGC gaps down to recommendations</h3><p class="how">How</p><p>Led the audit from scoping through remediation, with an owner and fix date for every gap</p></div>
       <div class="res"><b>3</b><h3>Analysts led for 3+ years</h3><p class="how">How</p><p>Hired, set priorities, ran 1:1s and performance reviews, and kept the team on a fixed audit calendar</p></div>
   </div>
 </div></section>
@@ -157,9 +147,9 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
   <h2>Career path</h2>
   <p class="sub">I started on the operations side, handling incidents and alerts. That is why my control designs hold up for the people who run them.</p>
   <ul class="timeline">
-    <li class="now"><h3>Team Lead, Security Analyst (GRC)</h3><p>Lead 3 analysts and own the audit and risk calendar and reporting to leadership. ISO 27001, SOC 2 Type II, SOX ITGC, PCI DSS v4.0.1, and third-party risk for 200+ vendors.</p></li>
-    <li><h3>Senior Security and GRC Analyst</h3><p>Built the evidence process for 80+ SOC 2 and ISO 27001 controls, later the base of the full GRC program. Cut critical vulnerabilities by 40% and closed 12 critical AWS configuration gaps before audit season.</p></li>
-    <li><h3>IT Security Analyst</h3><p>Handled 20+ security incidents from detection to closure at a regulated pension fund administrator, and prepared evidence for regulator audits.</p></li>
+    <li class="now"><p class="yr">2023 to now</p><h3>Team Lead, Security Analyst (GRC)</h3><p>Lead a team of 3 and own audit, risk, and security reporting to leadership.</p></li>
+    <li><p class="yr">2021 to 2023</p><h3>Senior Security and GRC Analyst</h3><p>Built the evidence process that became the full GRC program, and ran vulnerability and cloud fixes.</p></li>
+    <li><p class="yr">2019 to 2021</p><h3>IT Security Analyst</h3><p>Handled security incidents and regulator audit evidence at a regulated pension fund.</p></li>
   </ul>
 </div></section>
 
@@ -207,6 +197,7 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
   <p class="sub" style="margin:0 auto">Hiring for a GRC or security compliance lead? Send me a note.</p>
   <div class="btns">
     <a class="btn primary" href="mailto:ebohc@protonmail.com">ebohc@protonmail.com</a>
+    <a class="btn ghost" href="mailto:ebohc@protonmail.com?subject=Resume%20request">Request my resume</a>
     <a class="btn ghost" href="https://github.com/ebohc">GitHub</a>
   </div>
 </div></section>
