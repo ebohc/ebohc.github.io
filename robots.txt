@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eboh.ca/sitemap.xml
