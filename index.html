@@ -64,6 +64,8 @@ td:last-child{color:var(--muted)}
 .timeline p{margin:0;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .card{display:block;background:var(--soft);border-radius:18px;padding:28px 28px 24px;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.card.wide{grid-column:1/-1;background:#0b2a4a;color:#fff}
+.card.wide h3{color:#fff}.card.wide p{color:#c9d6e6}.card.wide .tag{display:inline-block;background:#2997ff;color:#fff;padding:3px 8px;border-radius:4px}.card.wide .go{color:#9ecbff}
 .card:hover{transform:scale(1.015);box-shadow:0 8px 30px rgba(0,0,0,.08);text-decoration:none}
 .card .tag{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .card h3{margin:0 0 6px;font-size:22px;font-weight:600;letter-spacing:-.01em}
@@ -159,8 +161,9 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
 
 <section id="work"><div class="wrap">
   <h2>Selected work</h2>
-  <p class="sub">Eleven of 31 projects in my GRC Toolkit. Each one uses a fictional company, so the methods are public and no employer data is.</p>
+  <p class="sub">Eleven of 31 projects in my GRC Toolkit. Two are live case studies. The rest use a fictional company, so the methods are public and no employer data is.</p>
   <div class="grid">
+    <a class="card wide" href="https://github.com/ebohc/grc-toolkit/tree/main/domain-email-security-case-study"><span class="tag">Live case study</span><h3>Securing This Domain and Email</h3><p>DMARC on reject, DNSSEC, CAA, and a content security policy on eboh.ca, with commands to check each one.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting"><span class="tag">Leadership</span><h3>Executive Risk Reporting</h3><p>A one-page board report with risk appetite, 8 indicators, and 3 decisions for leadership to make.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program"><span class="tag">AI governance</span><h3>AI Governance Program</h3><p>AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/sox-itgc-program"><span class="tag">Audit</span><h3>SOX IT General Controls Program</h3><p>How 10 year-one audit gaps became 2, and why timing decided the last two.</p><span class="go">View project &rarr;</span></a>
@@ -170,7 +173,6 @@ footer{padding:22px 0;color:var(--muted);font-size:12px;text-align:center;backgr
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/control-testing-method"><span class="tag">Assurance</span><h3>Control Testing Method</h3><p>Testing controls the way an auditor will, including how to judge an exception.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/identity-access-governance"><span class="tag">Access</span><h3>Identity and Access Governance</h3><p>Leaver, mover, and admin access controls, with a test of the 24-hour leaver rule.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/canadian-privacy-program"><span class="tag">Privacy</span><h3>Canadian Privacy Program</h3><p>Breach assessment and reporting under PIPEDA and Quebec Law 25, with a data map and PIA screening.</p><span class="go">View project &rarr;</span></a>
-    <a class="card" href="https://github.com/ebohc/grc-toolkit/tree/main/domain-email-security-case-study"><span class="tag">Live case study</span><h3>Securing This Domain and Email</h3><p>DMARC on reject, DNSSEC, CAA, and a content security policy on eboh.ca, with commands to check each one.</p><span class="go">View project &rarr;</span></a>
     <a class="card" href="https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md"><span class="tag">Cloud</span><h3>AWS Compliance Case Study</h3><p>A control gap found, fixed, and re-tested in a live AWS account.</p><span class="go">View project &rarr;</span></a>
   </div>
   <p class="more"><a href="https://github.com/ebohc/grc-toolkit"><b>All 31 projects in the GRC Toolkit &rarr;</b></a></p>
