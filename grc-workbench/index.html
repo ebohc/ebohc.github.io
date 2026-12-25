@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A working demo of a small compliance program: ISO 27001, NIST CSF 2.0 and CPCSC Level 1 in one place. The company is made up.">
+<meta property="og:title" content="GRC Workbench">
+<meta property="og:description" content="One company, three security frameworks, and what to fix first. Opens in your browser. The company is made up.">
+<meta property="og:image" content="https://eboh.ca/grc-workbench/share.png">
+<meta property="og:url" content="https://eboh.ca/grc-workbench/">
+<meta name="twitter:card" content="summary_large_image">
+<title>GRC Workbench</title>
+<link rel="icon" href="logo.svg">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="look.css" media="screen">
+</head>
+<body>
+<noscript><p style="padding:40px;font:18px sans-serif">GRC Workbench needs JavaScript to run. The <a href="DECISIONS.md">design notes</a> can be read without it.</p></noscript>
+<div id="gate" class="gate" hidden></div>
+<div id="shell" hidden>
+<div id="col"><header id="top"><button id="logo" data-v="home" aria-label="GRC Workbench, home"><img src="logo.svg" width="32" height="32" alt=""><span>GRC Workbench</span></button>
+<nav id="mainnav" aria-label="Main"><button data-v="home">Summary</button><button data-v="atlas">Map</button><button data-v="notes">Decisions</button><button data-v="frameworks">Frameworks</button><button data-v="reqs">Requirements</button><button data-v="evidence">Evidence</button><button data-v="incidents">Incidents</button><button data-v="risks">Risks</button><button data-v="vendors">Vendors</button><button data-v="policies">Policies</button><button data-v="tasks">Tasks</button><button data-v="reports">Reports</button><button id="more" aria-haspopup="true" aria-expanded="false" aria-controls="moremenu">More<svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 4.500 6 8l3.500-3.500"/></svg></button><div id="moremenu" hidden></div></nav>
+<div id="caps"><button id="sch" class="ib" aria-label="Search" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13ZM15.5 15.5 20 20"/></svg></button><button id="bell" class="ib" data-v="notices" aria-label="Notifications"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4ZM10 20.5h4"/></svg><b id="belln" hidden></b></button><button id="lock" title="Save and lock GRC Workbench">Lock</button></div>
+<div id="findbox" class="find" hidden><input id="find" type="search" placeholder="Search everything" aria-label="Search everything" autocomplete="off"><div id="found" hidden></div></div></header>
+<div id="fwbar" hidden><button class="link" data-v="frameworks" id="fwback">Frameworks</button><span id="fwname"></span><nav aria-label="Framework"><button data-v="overview">Overview</button><button data-v="scope">Details</button><button data-v="controls">Requirements</button><button data-v="gaps">Gaps</button><button data-v="report">Report</button></nav></div>
+<div id="smp" role="note" hidden></div>
+<div id="bar" role="status" hidden></div>
+<main class="w" id="main"></main>
+<footer><div class="w dim sm" style="padding-block:26px 40px">A demo by Victor Eboh. The company, people and answers are made up. Nothing you type leaves your browser. <a href="https://eboh.ca/">Back to eboh.ca</a></div></footer>
+</div></div>
+<div id="opening" hidden aria-hidden="true"></div>
+<div id="toast" role="status" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lenses"></defs></svg>
+<script src="frameworks.js"></script>
+<script src="files.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

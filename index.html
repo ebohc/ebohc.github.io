@@ -86,6 +86,8 @@ section{padding:110px 0}
 .wc p{margin:0;color:var(--muted);font-size:16px;flex:1}
 .wc .go{margin-top:22px;color:var(--accent);font-size:15px}
 .wc .go::after{content:" \203A"}
+.wc.wide{grid-column:1/-1;background:linear-gradient(135deg,#fff 0%,#fff 60%,#e8eef5 100%)}
+.wc.wide h3{font-size:28px}
 .allw{text-align:center;margin-top:48px}
 
 /* approach */
@@ -188,8 +190,9 @@ footer a:hover{color:var(--ink)}
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="sh"><h2>Selected work.</h2><p>Six of 38 projects in my GRC Toolkit. Most use a fictional company, so the methods are public and no employer data is.</p></div>
+  <div class="sh"><h2>Selected work.</h2><p>A working demo, plus six of 38 projects in my GRC Toolkit. All use made-up companies, so the methods are public and no employer data is.</p></div>
   <div class="work">
+    <a class="wc wide" href="/grc-workbench/"><span class="k">Live demo, opens in your browser</span><h3>GRC Workbench</h3><p>One made-up manufacturer, three frameworks (ISO 27001, NIST CSF 2.0 and CPCSC Level 1) and what to fix first. Start on the board summary, change an answer, and watch eight gaps become four. Nothing to install, no login.</p><span class="go">Open the demo</span></a>
     <a class="wc" href="https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting"><span class="k">Board reporting</span><h3>Executive Risk Reporting</h3><p>A one-page board report with risk appetite, 8 key risk indicators and 3 decisions for leadership.</p><span class="go">View project</span></a>
     <a class="wc" href="https://github.com/ebohc/grc-toolkit/tree/main/ai-guardrails-playbook"><span class="k">AI governance</span><h3>AI Guardrails Playbook</h3><p>What a GRC leader does when the company starts using AI. A 90-day plan and ten real scenarios, from shadow AI to AI agents.</p><span class="go">View project</span></a>
     <a class="wc" href="https://github.com/ebohc/grc-toolkit/tree/main/sox-itgc-program"><span class="k">Audit</span><h3>SOX IT General Controls Program</h3><p>How 10 year-one audit gaps became 2, and why timing decided the last two.</p><span class="go">View project</span></a>
